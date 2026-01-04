@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATUAS - Association of Technical University Accounting Students</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ============================================
+         TOP BAR
+         ============================================ -->
+    <div class="top-bar">
+        <div class="container">
+            <div>
+                <i class="fas fa-phone"></i> +233 123 456 789 | 
+                <i class="fas fa-envelope"></i> info@atuas.edu.gh
+            </div>
+            <div>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         HEADER & NAVIGATION
+         ============================================ -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <!-- LOGO SECTION - Replace with your ATUAS logo -->
+                <div class="logo-container">
+                    <div class="logo">ATUAS</div>
+                    <div class="logo-text">
+                        <h1>ATUAS</h1>
+                        <p>Association of Technical University Accounting Students</p>
+                    </div>
+                </div>
+
+                <!-- DESKTOP & MOBILE NAVIGATION MENU -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    
+                    <li class="has-dropdown">
+                        <a href="about.html">
+                            About <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html#about-dept">About ATUAS</a></li>
+                            <li><a href="about.html#vision">Vision & Mission</a></li>
+                            <li><a href="about.html#history">History</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="has-dropdown">
+                        <a href="academics.html">
+                            Academics <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="academics.html#programs">Academic Programs</a></li>
+                            <li><a href="academics.html#courses">Course Structure</a></li>
+                            <li><a href="academics.html#timetables">Timetables</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="has-dropdown">
+                        <a href="people.html">
+                            People <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="people.html#lecturers">Lecturers</a></li>
+                            <li><a href="people.html#executives">Department Executives</a></li>
+                            <li><a href="people.html#leaders">Student Leaders</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="has-dropdown">
+                        <a href="students.html">
+                            Students <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="students.html#notices">Notices & Announcements</a></li>
+                            <li><a href="students.html#resources">Resources</a></li>
+                            <li><a href="students.html#downloads">Downloads</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="has-dropdown">
+                        <a href="media.html">
+                            Media <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="media.html#news">News</a></li>
+                            <li><a href="media.html#gallery">Gallery</a></li>
+                            <li><a href="media.html#events">Events</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- HAMBURGER MENU BUTTON (Mobile Only) -->
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HERO SECTION WITH IMAGE SLIDER
+         ============================================ -->
+    <section class="hero-section">
+        <div class="hero-slider">
+            <!-- SLIDE 1 - Replace background-image URL in CSS -->
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <h1>Welcome to ATUAS</h1>
+                    <p>Association of Technical University Accounting Students</p>
+                    <a href="about.html" class="hero-btn">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- SLIDE 2 - Replace background-image URL in CSS -->
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <h1>Excellence in Accounting Education</h1>
+                    <p>Building Future Financial Leaders and Professionals</p>
+                    <a href="academics.html" class="hero-btn">Our Programs</a>
+                </div>
+            </div>
+            
+            <!-- SLIDE 3 - Replace background-image URL in CSS -->
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <h1>Join Our Community</h1>
+                    <p>Connect, Learn, and Grow with Fellow Accounting Students</p>
+                    <a href="contact.html" class="hero-btn">Get Involved</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDER NAVIGATION DOTS -->
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- ============================================
+         WELCOME SECTION
+         ============================================ -->
+    <section class="welcome-section">
+        <div class="container">
+            <div class="welcome-content">
+                <div class="welcome-text">
+                    <h3>Welcome to ATUAS</h3>
+                    <p>The Association of Technical University Accounting Students (ATUAS) is dedicated to fostering excellence in accounting education and professional development. We serve as a bridge between academic learning and professional practice in the accounting field.</p>
+                    <p>Our association brings together accounting students from technical universities across the region, providing a platform for networking, skill development, and career advancement. Through workshops, seminars, and industry partnerships, we prepare our members for successful careers in accounting and finance.</p>
+                    <p>Join us in our mission to develop competent, ethical, and innovative accounting professionals who will lead the future of the financial services industry.</p>
+                    <a href="about.html" class="hero-btn">Read More About Us</a>
+                </div>
+                <div class="welcome-image">
+                    <!-- Replace with your ATUAS image -->
+                    <img src="atuas2.jpg" alt="ATUAS">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         QUICK INFO SECTION
+         ============================================ -->
+    <section class="programs-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What We Offer</h2>
+                <p>Discover the opportunities available through ATUAS membership</p>
+            </div>
+            <div class="programs-grid">
+                <!-- Info Card 1 -->
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Academic Support</h3>
+                    <p>Access study materials, tutoring services, and academic workshops designed to help you excel in your accounting courses and examinations.</p>
+                </div>
+                
+                <!-- Info Card 2 -->
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Career Development</h3>
+                    <p>Connect with industry professionals, attend career fairs, and access internship opportunities with leading accounting firms and corporations.</p>
+                </div>
+                
+                <!-- Info Card 3 -->
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-users"></i></div>
+                    <h3>Networking Events</h3>
+                    <p>Build lasting professional relationships through our seminars, conferences, and social events with peers and industry leaders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         NOTICES SECTION
+         ============================================ -->
+    <section class="notices-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Announcements</h2>
+                <p>Stay updated with the latest news and notices from ATUAS</p>
+            </div>
+            <div class="notices-container">
+                <!-- Notice 1 -->
+                <div class="notice-item">
+                    <div class="notice-date">January 3, 2026</div>
+                    <h3>Annual General Meeting 2026</h3>
+                    <p>The ATUAS Annual General Meeting will be held on January 20th, 2026. All members are encouraged to attend. Agenda and venue details will be shared soon.</p>
+                </div>
+                
+                <!-- Notice 2 -->
+                <div class="notice-item">
+                    <div class="notice-date">December 28, 2025</div>
+                    <h3>Professional Accounting Workshop Series</h3>
+                    <p>Join us for a series of workshops on advanced accounting topics including financial reporting, auditing, and taxation. Registration opens January 10th.</p>
+                </div>
+                
+                <!-- Notice 3 -->
+                <div class="notice-item">
+                    <div class="notice-date">December 20, 2025</div>
+                    <h3>Membership Renewal for 2026</h3>
+                    <p>Membership renewal for the 2026 academic year is now open. Please visit the Students section to complete your renewal and enjoy continued benefits.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="students.html" class="hero-btn">View All Notices</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Section 1 -->
+                <div class="footer-section">
+                    <h3>About ATUAS</h3>
+                    <p>The Association of Technical University Accounting Students (ATUAS) is committed to excellence in accounting education and professional development for students across technical universities.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Footer Section 2 -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Programs</a></li>
+                        <li><a href="people.html">Our Team</a></li>
+                        <li><a href="students.html">Student Resources</a></li>
+                        <li><a href="media.html">News & Events</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Section 3 -->
+                <div class="footer-section">
+                    <h3>Student Resources</h3>
+                    <ul>
+                        <li><a href="students.html#notices">Announcements</a></li>
+                        <li><a href="students.html#resources">Study Materials</a></li>
+                        <li><a href="students.html#downloads">Downloads</a></li>
+                        <li><a href="academics.html#timetables">Timetables</a></li>
+                        <li><a href="media.html#events">Upcoming Events</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Section 4 -->
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Technical University Campus, Ghana</li>
+                        <li><i class="fas fa-phone"></i> +233 123 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@atuas.edu.gh</li>
+                        <li><i class="fas fa-clock"></i> Mon - Fri: 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ATUAS - Association of Technical University Accounting Students. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    
+    <!-- ============================================
+     ATUAS CHATBOT
+     Add this code BEFORE the </body> tag on ALL pages
+     ============================================ -->
+
+<!-- Chatbot Button -->
+<div class="chatbot-button" id="chatbotButton">
+    <i class="fas fa-comments"></i>
+    <span class="chat-badge">Help</span>
+</div>
+
+<!-- Chatbot Window -->
+<div class="chatbot-window" id="chatbotWindow">
+    <!-- Chatbot Header -->
+    <div class="chatbot-header">
+        <div class="chatbot-header-content">
+            <div class="chatbot-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="chatbot-title">
+                <h4>ATUAS Assistant</h4>
+                <span class="chatbot-status">Online</span>
+            </div>
+        </div>
+        <button class="chatbot-close" id="chatbotClose">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Chatbot Body -->
+    <div class="chatbot-body" id="chatbotBody">
+        <!-- Messages will appear here -->
+        <div class="chatbot-message bot-message">
+            <div class="message-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="message-content">
+                <p>Welcome to ATUAS! 👋 I'm here to help you find information quickly.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot Footer -->
+    <div class="chatbot-footer" id="chatbotFooter">
+        <!-- Initial form will be inserted here by JavaScript -->
+    </div>
+</div>
+</body>
+</html>
