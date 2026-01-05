@@ -231,17 +231,17 @@ header {
 /* HERO SLIDE BACKGROUND IMAGES - Replace URLs with your images */
 .hero-slide:nth-child(1) {
     background: linear-gradient(rgba(196, 30, 58, 0.7), rgba(26, 26, 26, 0.7)), 
-                url('atuas1.jpg') center/cover;
+                url('images/atuas1.jpg') center/cover;
 }
 
 .hero-slide:nth-child(2) {
     background: linear-gradient(rgba(196, 30, 58, 0.7), rgba(26, 26, 26, 0.7)), 
-                url('atuas1') center/cover;
+                url('images/5d8d1505b00ba.jpg') center/cover;
 }
 
 .hero-slide:nth-child(3) {
     background: linear-gradient(rgba(196, 30, 58, 0.7), rgba(26, 26, 26, 0.7)), 
-                url('atuas2.jpg') center/cover;
+                url('images/hero2.jpg') center/cover;
 }
 
 .hero-content {
